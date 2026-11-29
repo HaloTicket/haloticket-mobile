@@ -43,3 +43,6 @@ yarn-error.*
 .env
 
 .npmrc
+
+# Tài liệu tổng hợp cho báo cáo khóa luận (chỉ lưu nội bộ, không đưa lên repo)
+docs/kltn/
